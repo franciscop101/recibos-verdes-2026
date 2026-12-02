@@ -1,3 +1,2 @@
 User-agent: *
 Allow: /
-Sitemap: https://franciscop101.github.io/recibos-verdes-2026/sitemap.xml
